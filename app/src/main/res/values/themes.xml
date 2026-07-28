@@ -1,0 +1,4 @@
+<resources>
+    <!-- Required base theme for Material3 — actual theming is done in Compose -->
+    <style name="Theme.Saloon" parent="Theme.Material3.DayNight.NoActionBar" />
+</resources>
